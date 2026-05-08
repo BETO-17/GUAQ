@@ -1,0 +1,81 @@
+/* Contenedor general */
+.app-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  font-family: sans-serif;
+}
+
+/* Página de inicio */
+.home-page {
+  text-align: center;
+}
+
+.qr-section {
+  margin: 2rem 0;
+}
+
+.qr-section canvas {
+  /* Si usas QRCodeCanvas en lugar de QRCodeSVG */
+  display: inline-block;
+}
+
+/* Formulario */
+.formulario-visita {
+  background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.campo {
+  margin-bottom: 1.2rem;
+}
+
+.campo label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.error {
+  color: #d32f2f;
+  font-size: 0.85rem;
+  display: block;
+  margin-top: 0.25rem;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.form-exito {
+  text-align: center;
+  background: #e8f5e9;
+  padding: 2rem;
+  border-radius: 8px;
+}
